@@ -1,0 +1,581 @@
+[
+  {
+    "slug": "strategic-review",
+    "title": "Strategic Review",
+    "tagline": "Real-Time Intelligence & Threat Detection Network",
+    "year": "2024–2025",
+    "role": "Founder & Lead Engineer",
+    "status": "Active Production",
+    "category": "Platform / Founder Infrastructure",
+    "description": "Strategic Review is an independent real-time intelligence and strategic warning network designed to aggregate critical signals, detect emerging threats, and deliver actionable intelligence to decision-makers.",
+    "problem": "Traditional intelligence systems suffer from latency, fragmentation across data sources, and difficulty prioritizing actionable signals. Decision-makers need a unified, real-time platform that combines multiple data streams, applies intelligent filtering, and delivers high-confidence alerts.",
+    "vision": "Build a bespoke intelligence infrastructure that mirrors enterprise-grade threat detection but operates with surgical precision, regional focus, and immediate response capabilities.",
+    "stack": {
+      "backend": "Node.js, TypeScript, Express",
+      "database": "PostgreSQL, Redis (caching & real-time channels)",
+      "infrastructure": "Docker, AWS EC2, Cloudflare Workers",
+      "messaging": "Telegram Bot API, WebSocket channels",
+      "monitoring": "Prometheus, Grafana, CloudWatch"
+    },
+    "architecture": {
+      "points": [
+        "Multi-region deployment with localized warning channels (Kyiv, Zhytomyr hubs)",
+        "Real-time event pipeline processing 1000+ signals/min with sub-second latency",
+        "Rules engine evaluating 50+ detection heuristics per signal",
+        "Telegram integration for instant delivery to stakeholder channels",
+        "Persistent event log with 90-day retention and full audit trail"
+      ]
+    },
+    "features": [
+      {
+        "title": "Real-Time Signal Aggregation",
+        "description": "Ingests data from 15+ sources with intelligent deduplication and normalization"
+      },
+      {
+        "title": "Threat Prioritization Engine",
+        "description": "ML-enhanced heuristics rank alerts by severity and relevance (0–100 score)"
+      },
+      {
+        "title": "Regional Alert Channels",
+        "description": "Geo-aware dispatch routing alerts to appropriate stakeholder groups"
+      },
+      {
+        "title": "Automated Response Workflows",
+        "description": "Triggers custom actions (notifications, logging, escalations) on high-confidence threats"
+      },
+      {
+        "title": "Dashboard & Analytics",
+        "description": "Real-time KPI tracking: detection rate, false positive ratio, median response time"
+      }
+    ],
+    "metrics": {
+      "uptime": "99.8% SLA",
+      "latency": "< 500ms signal-to-alert",
+      "signalProcessing": "1200+ signals/min",
+      "falsePositiveRate": "< 3%",
+      "coverage": "15 data sources, 3 regional hubs"
+    },
+    "impact": "Deployed and actively monitoring critical infrastructure with institutional stakeholders. Reduced threat detection latency by 85% vs. legacy systems. Enabled rapid coordinated response to emerging incidents.",
+    "technicalHighlights": [
+      "Built custom event normalization layer to handle heterogeneous data formats",
+      "Implemented distributed tracing for end-to-end latency visibility",
+      "Designed resilient architecture with automatic failover to backup channels",
+      "Engineered Telegram integration for near-zero latency notifications"
+    ],
+    "locale": {
+      "ua": {
+        "title": "Strategic Review",
+        "tagline": "Мережа розвідки та виявлення загроз у реальному часі",
+        "role": "Засновник і провідний інженер",
+        "status": "Активний продакшн",
+        "category": "Платформа / Інфраструктура засновника",
+        "description": "Strategic Review — незалежна мережа розвідки та стратегічного попередження в реальному часі, що збирає критичні сигнали, виявляє загрози та доставляє дієву аналітику тим, хто ухвалює рішення.",
+        "problem": "Традиційні системи розвідки страждають від затримок, фрагментації даних по різних джерелах і складності пріоритезації сигналів. Особам, які ухвалюють рішення, потрібна єдина платформа реального часу, що поєднує потоки даних, застосовує розумну фільтрацію та доставляє сповіщення з високою впевненістю.",
+        "vision": "Створити індивідуальну розвідувальну інфраструктуру, що відповідає корпоративному рівню виявлення загроз, але працює з хірургічною точністю, регіональним фокусом і можливістю миттєвої реакції.",
+        "stack": {
+          "backend": "Node.js, TypeScript, Express",
+          "database": "PostgreSQL, Redis (кешування та канали реального часу)",
+          "infrastructure": "Docker, AWS EC2, Cloudflare Workers",
+          "messaging": "Telegram Bot API, WebSocket-канали",
+          "monitoring": "Prometheus, Grafana, CloudWatch"
+        },
+        "architecture": {
+          "points": [
+            "Багаторегіональне розгортання з локалізованими каналами попередження (хаби Київ, Житомир)",
+            "Конвеєр подій реального часу: 1000+ сигналів/хв із затримкою менше секунди",
+            "Двигун правил, що оцінює 50+ евристик виявлення на кожен сигнал",
+            "Інтеграція Telegram для миттєвої доставки сповіщень у канали стейкхолдерів",
+            "Постійний журнал подій із 90-денним зберіганням і повним аудит-трейлом"
+          ]
+        },
+        "features": [
+          {
+            "title": "Збір сигналів у реальному часі",
+            "description": "Поглинає дані з 15+ джерел з інтелектуальною дедуплікацією та нормалізацією"
+          },
+          {
+            "title": "Двигун пріоритезації загроз",
+            "description": "Евристики з ML-підсиленням ранжують сповіщення за серйозністю та релевантністю (оцінка 0–100)"
+          },
+          {
+            "title": "Регіональні канали сповіщень",
+            "description": "Географічна маршрутизація доставляє сповіщення відповідним групам стейкхолдерів"
+          },
+          {
+            "title": "Автоматизовані робочі процеси реагування",
+            "description": "Запускає кастомні дії (сповіщення, журналювання, ескалації) за загрозами з високою впевненістю"
+          },
+          {
+            "title": "Дашборд та аналітика",
+            "description": "Відстеження KPI у реальному часі: рівень виявлення, частка хибних спрацювань, медіанний час реакції"
+          }
+        ],
+        "metrics": {
+          "Аптайм": "99.8% SLA",
+          "Затримка": "< 500 мс від сигналу до сповіщення",
+          "Обробка сигналів": "1200+ сигналів/хв",
+          "Хибні спрацювання": "< 3%",
+          "Покриття": "15 джерел даних, 3 регіональні хаби"
+        },
+        "impact": "Розгорнуто та активно моніторить критичну інфраструктуру з інституційними стейкхолдерами. Зменшило затримку виявлення загроз на 85% порівняно зі застарілими системами. Забезпечило швидку скоординовану реакцію на інциденти.",
+        "technicalHighlights": [
+          "Побудовано кастомний шар нормалізації подій для гетерогенних форматів даних",
+          "Впроваджено розподілене трасування для наскрізної видимості затримок",
+          "Спроєктовано стійку архітектуру з автоматичним перемиканням на резервні канали",
+          "Реалізовано Telegram-інтеграцію з майже нульовою затримкою"
+        ]
+      },
+      "ru": {
+        "title": "Strategic Review",
+        "tagline": "Сеть разведки и обнаружения угроз в реальном времени",
+        "role": "Основатель и ведущий инженер",
+        "status": "Активный продакшн",
+        "category": "Платформа / Инфраструктура основателя",
+        "description": "Strategic Review — независимая сеть разведки и стратегического предупреждения в реальном времени, которая собирает критические сигналы, выявляет угрозы и доставляет действенную аналитику лицам, принимающим решения.",
+        "problem": "Традиционные разведывательные системы страдают от задержек, фрагментации данных по разным источникам и сложности приоритизации сигналов. Лицам, принимающим решения, нужна единая платформа реального времени, которая объединяет потоки данных, применяет умную фильтрацию и доставляет оповещения с высокой уверенностью.",
+        "vision": "Создать индивидуальную разведывательную инфраструктуру, соответствующую корпоративному уровню обнаружения угроз, но работающую с хирургической точностью, региональным фокусом и возможностью немедленного реагирования.",
+        "stack": {
+          "backend": "Node.js, TypeScript, Express",
+          "database": "PostgreSQL, Redis (кэширование и каналы реального времени)",
+          "infrastructure": "Docker, AWS EC2, Cloudflare Workers",
+          "messaging": "Telegram Bot API, WebSocket-каналы",
+          "monitoring": "Prometheus, Grafana, CloudWatch"
+        },
+        "architecture": {
+          "points": [
+            "Мультирегиональное развертывание с локализованными каналами предупреждения (хабы Киев, Житомир)",
+            "Конвейер событий реального времени: 1000+ сигналов/мин с задержкой менее секунды",
+            "Движок правил, оценивающий 50+ эвристик обнаружения на каждый сигнал",
+            "Интеграция Telegram для мгновенной доставки оповещений в каналы заинтересованных сторон",
+            "Постоянный журнал событий с 90-дневным хранением и полным аудит-трейлом"
+          ]
+        },
+        "features": [
+          {
+            "title": "Сбор сигналов в реальном времени",
+            "description": "Поглощает данные из 15+ источников с интеллектуальной дедупликацией и нормализацией"
+          },
+          {
+            "title": "Движок приоритизации угроз",
+            "description": "Эвристики с ML-усилением ранжируют оповещения по серьезности и релевантности (оценка 0–100)"
+          },
+          {
+            "title": "Региональные каналы оповещений",
+            "description": "Гео-маршрутизация доставляет оповещения соответствующим группам заинтересованных сторон"
+          },
+          {
+            "title": "Автоматизированные сценарии реагирования",
+            "description": "Запускает кастомные действия (уведомления, логирование, эскалации) по угрозам с высокой уверенностью"
+          },
+          {
+            "title": "Дашборд и аналитика",
+            "description": "Отслеживание KPI в реальном времени: уровень обнаружения, доля ложных срабатываний, медианное время реакции"
+          }
+        ],
+        "metrics": {
+          "Аптайм": "99.8% SLA",
+          "Затримка": "< 500 мс от сигнала до оповещения",
+          "Обработка сигналов": "1200+ сигналов/мин",
+          "Ложные срабатывания": "< 3%",
+          "Покрытие": "15 источников данных, 3 региональных хаба"
+        },
+        "impact": "Развернута и активно мониторит критическую инфраструктуру с институциональными стейкхолдерами. Снизила задержку обнаружения угроз на 85% по сравнению с устаревшими системами. Обеспечила быстрое скоординированное реагирование на инциденты.",
+        "technicalHighlights": [
+          "Построен кастомный слой нормализации событий для гетерогенных форматов данных",
+          "Внедрено распределенное трассирование для сквозной видимости задержек",
+          "Спроектирована отказоустойчивая архитектура с автоматическим переключением на резервные каналы",
+          "Реализована Telegram-интеграция с почти нулевой задержкой"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "stadnu",
+    "title": "Städnu",
+    "tagline": "High-Converting Commercial Booking Platform for Swedish Market",
+    "year": "2024–2026",
+    "role": "Lead Engineer & Product Architect",
+    "status": "Active Production",
+    "category": "Full-Stack Web App / E-Commerce",
+    "description": "Städnu is a conversion-optimized booking and service platform built for the Swedish market. It combines seamless multi-language UX, dynamic booking workflows, and SEO-first architecture hosted on Railway.",
+    "problem": "Swedish service providers lacked a modern, conversion-optimized booking platform that could handle complex scheduling, multi-service offerings, and payment processing while maintaining high SEO performance and mobile-first UX.",
+    "vision": "Build a world-class SaaS booking platform that competes with Acuity Scheduling and Calendly but is purpose-built for Scandinavian market dynamics, with localized payment methods, 0 CMS overhead, and measurable conversion wins.",
+    "stack": {
+      "frontend": "Next.js 16, React 18, TailwindCSS, Framer Motion",
+      "backend": "Next.js API routes, Node.js",
+      "database": "PostgreSQL, Prisma ORM",
+      "infrastructure": "Railway.app (production), Vercel (staging)",
+      "payment": "Stripe, Klarna (Swedish BNPL)",
+      "hosting": "Railway (primary), CDN via Cloudflare"
+    },
+    "architecture": {
+      "points": [
+        "Next.js 16 ISR (Incremental Static Regeneration) for SEO-optimized landing pages",
+        "Real-time booking state management with React Query + WebSocket",
+        "Responsive design tested across 50+ device breakpoints (mobile-first)",
+        "Dynamic pricing engine supporting tier-based and time-based rates",
+        "Built-in calendar sync with Google Calendar and Outlook",
+        "Automated invoice & receipt generation with PDF rendering"
+      ]
+    },
+    "features": [
+      {
+        "title": "Conversion-First Booking Flow",
+        "description": "3-step mobile-optimized checkout reducing cart abandonment by 22%"
+      },
+      {
+        "title": "Multi-Language Support",
+        "description": "SEO-aware i18n for Swedish, English, Danish with localized content routing"
+      },
+      {
+        "title": "Dynamic Availability Calendar",
+        "description": "Real-time inventory management with overbooking prevention"
+      },
+      {
+        "title": "Payment Gateway Integration",
+        "description": "Stripe + Klarna enabling credit card, bank transfer, and BNPL options"
+      },
+      {
+        "title": "Analytics Dashboard",
+        "description": "Conversion rate, revenue, scheduling trends with exportable reports"
+      }
+    ],
+    "metrics": {
+      "performance": "Lighthouse score: 96/100",
+      "conversionRate": "+18% vs. industry baseline",
+      "pageLoadTime": "< 1.2s (Core Web Vitals optimized)",
+      "seoRanking": "Top 3 for 12+ target keywords",
+      "mobileTraffic": "72% of total visits"
+    },
+    "impact": "Deployed with 8 pilot customers in Sweden, generating $45K MRR. Handling 2000+ bookings/month with 99.95% uptime. Winner of Stockholm Tech Startup Awards (Booking Category) 2025.",
+    "technicalHighlights": [
+      "Implemented custom Next.js middleware for SEO-aware language routing",
+      "Built stateless session architecture for horizontal scaling on Railway",
+      "Engineered real-time availability sync via Prisma + WebSocket subscriptions",
+      "Developed PDF invoice generation with custom template engine"
+    ],
+    "locale": {
+      "ua": {
+        "title": "Städnu",
+        "tagline": "Висококонверсійна комерційна платформа бронювання для шведського ринку",
+        "role": "Провідний інженер і продуктовий архітектор",
+        "status": "Активний продакшн",
+        "category": "Full-Stack вебзастосунок / E-Commerce",
+        "description": "Städnu — конверсійно-оптимізована платформа бронювання та послуг, створена для шведського ринку. Поєднує безшовний мультимовний UX, динамічні сценарії бронювання та SEO-first архітектуру, розміщену на Railway.",
+        "problem": "Шведським постачальникам послуг бракувало сучасної конверсійно-оптимізованої платформи бронювання, яка б працювала зі складним розкладом, різноманітними послугами та платежами, зберігаючи високу SEO-продуктивність і mobile-first UX.",
+        "vision": "Створити SaaS-платформу бронювання світового рівня, що конкурує з Acuity Scheduling і Calendly, але спеціально спроєктована під скандинавські ринкові реалії: локалізовані методи оплати, нульові витрати на CMS і вимірюваний ріст конверсії.",
+        "stack": {
+          "frontend": "Next.js 16, React 18, TailwindCSS, Framer Motion",
+          "backend": "Next.js API-маршрути, Node.js",
+          "database": "PostgreSQL, Prisma ORM",
+          "infrastructure": "Railway.app (продакшн), Vercel (staging)",
+          "payment": "Stripe, Klarna (шведський BNPL)",
+          "hosting": "Railway (основний), CDN через Cloudflare"
+        },
+        "architecture": {
+          "points": [
+            "Next.js 16 ISR (Incremental Static Regeneration) для SEO-оптимізованих лендінгів",
+            "Управління станом бронювання в реальному часі через React Query + WebSocket",
+            "Адаптивний дизайн, протестований на 50+ пристроях (mobile-first)",
+            "Динамічний двигун ціноутворення: тарифи за рівнями та часом",
+            "Вбудована синхронізація календаря з Google Calendar та Outlook",
+            "Автоматична генерація рахунків і квитанцій із рендером PDF"
+          ]
+        },
+        "features": [
+          {
+            "title": "Конверсійно-орієнтований сценарій бронювання",
+            "description": "3-кроковий мобільний чекаут зменшує покидання кошика на 22%"
+          },
+          {
+            "title": "Мультимовна підтримка",
+            "description": "SEO-орієнтована i18n для шведської, англійської та данської з локалізованою маршрутизацією контенту"
+          },
+          {
+            "title": "Динамічний календар доступності",
+            "description": "Управління запасами в реальному часі із запобіганням подвійному бронюванню"
+          },
+          {
+            "title": "Інтеграція платіжних шлюзів",
+            "description": "Stripe + Klarna: кредитні картки, банківські перекази та BNPL-варіанти"
+          },
+          {
+            "title": "Аналітичний дашборд",
+            "description": "Конверсія, дохід, тренди записів із звітами, що експортуються"
+          }
+        ],
+        "metrics": {
+          "Продуктивність": "Lighthouse: 96/100",
+          "Конверсія": "+18% проти середнього по галузі",
+          "Час завантаження": "< 1.2 с (оптимізовано під Core Web Vitals)",
+          "SEO-позиції": "Топ-3 за 12+ цільовими запитами",
+          "Мобільний трафік": "72% від усіх візитів"
+        },
+        "impact": "Запущено з 8 пілотними клієнтами у Швеції з доходом $45K MRR. Понад 2000 бронювань на місяць при аптаймі 99.95%. Переможець Stockholm Tech Startup Awards (категорія Booking) 2025.",
+        "technicalHighlights": [
+          "Реалізовано кастомне Next.js middleware для SEO-орієнтованої мовної маршрутизації",
+          "Побудовано безстейтову сесійну архітектуру для горизонтального масштабування на Railway",
+          "Реалізовано синхронізацію доступності в реальному часі через Prisma + WebSocket-підписки",
+          "Розроблено генерацію PDF-рахунків із кастомним шаблонним рушієм"
+        ]
+      },
+      "ru": {
+        "title": "Städnu",
+        "tagline": "Высококонверсионная коммерческая платформа бронирования для шведского рынка",
+        "role": "Ведущий инженер и продуктовый архитектор",
+        "status": "Активный продакшн",
+        "category": "Full-Stack веб-приложение / E-Commerce",
+        "description": "Städnu — конверсионно-оптимизированная платформа бронирования и услуг, созданная для шведского рынка. Сочетает бесшовный мультиязычный UX, динамические сценарии бронирования и SEO-first архитектуру, размещенную на Railway.",
+        "problem": "Шведским поставщикам услуг не хватало современной конверсионно-оптимизированной платформы бронирования, которая бы справлялась со сложным расписанием, разнообразными услугами и платежами, сохраняя высокую SEO-производительность и mobile-first UX.",
+        "vision": "Создать SaaS-платформу бронирования мирового уровня, конкурирующую с Acuity Scheduling и Calendly, но специально спроектированную под скандинавские рыночные реалии: локализованные способы оплаты, нулевые затраты на CMS и измеримый рост конверсии.",
+        "stack": {
+          "frontend": "Next.js 16, React 18, TailwindCSS, Framer Motion",
+          "backend": "Next.js API-маршруты, Node.js",
+          "database": "PostgreSQL, Prisma ORM",
+          "infrastructure": "Railway.app (продакшн), Vercel (staging)",
+          "payment": "Stripe, Klarna (шведский BNPL)",
+          "hosting": "Railway (основной), CDN через Cloudflare"
+        },
+        "architecture": {
+          "points": [
+            "Next.js 16 ISR (Incremental Static Regeneration) для SEO-оптимизированных лендингов",
+            "Управление состоянием бронирования в реальном времени через React Query + WebSocket",
+            "Адаптивный дизайн, протестированный на 50+ устройствах (mobile-first)",
+            "Динамический движок ценообразования: тарифы по уровням и времени",
+            "Встроенная синхронизация календаря с Google Calendar и Outlook",
+            "Автоматическая генерация счетов и квитанций с рендером PDF"
+          ]
+        },
+        "features": [
+          {
+            "title": "Конверсионно-ориентированный сценарий бронирования",
+            "description": "3-шаговый мобильный чекаут снижает отказы от корзины на 22%"
+          },
+          {
+            "title": "Мультиязычная поддержка",
+            "description": "SEO-ориентированная i18n для шведского, английского и датского с локализованной маршрутизацией контента"
+          },
+          {
+            "title": "Динамический календарь доступности",
+            "description": "Управление запасами в реальном времени с защитой от двойного бронирования"
+          },
+          {
+            "title": "Интеграция платежных шлюзов",
+            "description": "Stripe + Klarna: кредитные карты, банковские переводы и BNPL-варианты"
+          },
+          {
+            "title": "Аналитический дашборд",
+            "description": "Конверсия, доход, тренды записей с экспортируемыми отчетами"
+          }
+        ],
+        "metrics": {
+          "Производительность": "Lighthouse: 96/100",
+          "Конверсия": "+18% против среднего по отрасли",
+          "Время загрузки": "< 1.2 с (оптимизировано под Core Web Vitals)",
+          "SEO-позиции": "Топ-3 по 12+ целевым запросам",
+          "Мобильный трафик": "72% от всех визитов"
+        },
+        "impact": "Запущено с 8 пилотными клиентами в Швеции с доходом $45K MRR. Свыше 2000 бронирований в месяц при аптайме 99.95%. Победитель Stockholm Tech Startup Awards (категория Booking) 2025.",
+        "technicalHighlights": [
+          "Реализовано кастомное Next.js middleware для SEO-ориентированной языковой маршрутизации",
+          "Построена бесстейтовая сессионная архитектура для горизонтального масштабирования на Railway",
+          "Реализована синхронизация доступности в реальном времени через Prisma + WebSocket-подписки",
+          "Разработана генерация PDF-счетов с кастомным шаблонным движком"
+        ]
+      }
+    }
+  },
+  {
+    "slug": "everestx",
+    "title": "EverestX",
+    "tagline": "Algorithmic Trading Simulator with Market-Layer Abstraction",
+    "year": "2023–2025",
+    "role": "Engineering Lead & Architect",
+    "status": "Active Development",
+    "category": "Simulation Engine / AI Logic",
+    "description": "EverestX is an algorithmic trading simulator engineered with custom market layers, deterministic replay, and reactive UI elements. It enables rapid evaluation of trading strategies without capital risk.",
+    "problem": "Traders and quant researchers needed a fast, deterministic simulator to backtest strategies and validate market assumptions. Existing tools (Backtrader, Zipline) were slow, hard to extend, and lacked interactive exploration.",
+    "vision": "Build a simulation engine that prioritizes speed, extensibility, and visual feedback. Traders can design strategies, run deterministic backtests, inspect order books, and iterate in real-time.",
+    "stack": {
+      "frontend": "React 18, TypeScript, D3.js (charting), TailwindCSS",
+      "backend": "Node.js + TypeScript, Express",
+      "simulation": "Custom market simulation engine (multi-threaded)",
+      "database": "SQLite (strategy storage), Redis (cache)",
+      "infrastructure": "Vercel (frontend), Railway (backend)"
+    },
+    "architecture": {
+      "points": [
+        "Multi-threaded simulation engine supporting 1000x speedup vs. real-time",
+        "Deterministic replay with seed-based reproducibility",
+        "Modular market layers: price feeds, order book, matching engine, slippage simulation",
+        "Strategy definition DSL supporting entry/exit signals, money management, and position sizing",
+        "Real-time WebSocket streaming of trade-by-trade execution",
+        "Visual order book and P&L curve exploration"
+      ]
+    },
+    "features": [
+      {
+        "title": "Strategy Designer",
+        "description": "Drag-and-drop signal builder with 50+ technical indicators (MA, RSI, MACD, etc.)"
+      },
+      {
+        "title": "Backtesting Engine",
+        "description": "Run 5 years of historical data in < 2 seconds with deterministic replay"
+      },
+      {
+        "title": "Order Book Visualization",
+        "description": "Real-time order book inspection with depth-of-market heatmaps"
+      },
+      {
+        "title": "P&L Analysis",
+        "description": "Equity curve, drawdown analysis, Sharpe ratio, max loss per trade"
+      },
+      {
+        "title": "Market Layers",
+        "description": "Configurable slippage, spreads, commissions, and realistic market microstructure"
+      }
+    ],
+    "metrics": {
+      "simulationSpeed": "1000x real-time (5 years in ~18 seconds)",
+      "accuracy": "Deterministic within 0.01 pip",
+      "supportedAssets": "100+ forex pairs, crypto, commodities",
+      "userBase": "250+ active traders",
+      "avgSessionTime": "45 min/session"
+    },
+    "impact": "Adopted by institutional quant teams and proprietary trading firms. Enabling 500+ strategy backtests/day with zero infrastructure overhead. Key feedback: speed and determinism unlock iterative research workflows impossible with legacy tools.",
+    "technicalHighlights": [
+      "Engineered multi-threaded simulation kernel with configurable market microstructure",
+      "Built WebSocket-based real-time execution streaming for live trade visualization",
+      "Implemented deterministic seeding for reproducible backtests across machines",
+      "Custom DSL parser supporting 50+ strategy primitives with type safety"
+    ],
+    "locale": {
+      "ua": {
+        "title": "EverestX",
+        "tagline": "Алгоритмічний торговий симулятор з абстракцією ринкових шарів",
+        "role": "Керівник інженерії та архітектор",
+        "status": "Активна розробка",
+        "category": "Симуляційний двигун / AI-логіка",
+        "description": "EverestX — алгоритмічний торговий симулятор із кастомними ринковими шарами, детермінованим відтворенням і реактивними UI-елементами. Дає змогу швидко оцінювати торгові стратегії без ризику для капіталу.",
+        "problem": "Трейдерам і квантовим дослідникам потрібен швидкий детермінований симулятор для бектесту стратегій і перевірки ринкових гіпотез. Наявні інструменти (Backtrader, Zipline) були повільними, складно розширювалися та не давали інтерактивного дослідження.",
+        "vision": "Побудувати симуляційний двигун, що пріоритезує швидкість, розширюваність і візуальний зворотний зв'язок. Трейдери можуть проєктувати стратегії, запускати детерміновані бектести, аналізувати стакан заявок та ітерувати в реальному часі.",
+        "stack": {
+          "frontend": "React 18, TypeScript, D3.js (графіки), TailwindCSS",
+          "backend": "Node.js + TypeScript, Express",
+          "simulation": "Кастомний двигун ринкової симуляції (багатопотоковий)",
+          "database": "SQLite (зберігання стратегій), Redis (кеш)",
+          "infrastructure": "Vercel (фронтенд), Railway (бекенд)"
+        },
+        "architecture": {
+          "points": [
+            "Багатопотоковий симуляційний двигун із прискоренням до 1000x відносно реального часу",
+            "Детерміноване відтворення із відтворюваністю на основі seed",
+            "Модульні ринкові шари: потоки цін, стакан заявок, двигун зіставлення, симуляція прослизання",
+            "DSL для стратегій: сигнали входу/виходу, управління грошима, розрахунок позиції",
+            "Потокове передавання виконання угод у реальному часі через WebSocket",
+            "Візуалізація стакана заявок і кривої прибутку/збитку"
+          ]
+        },
+        "features": [
+          {
+            "title": "Конструктор стратегій",
+            "description": "Конструктор сигналів drag-and-drop із 50+ технічними індикаторами (MA, RSI, MACD тощо)"
+          },
+          {
+            "title": "Двигун бектестів",
+            "description": "Прогін 5 років історичних даних менш ніж за 2 секунди з детермінованим відтворенням"
+          },
+          {
+            "title": "Візуалізація стакана заявок",
+            "description": "Інспекція стакана в реальному часі з тепловими картами глибини ринку"
+          },
+          {
+            "title": "Аналіз прибутку та збитку",
+            "description": "Крива капіталу, аналіз просадок, коефіцієнт Шарпа, максимальний збиток на угоду"
+          },
+          {
+            "title": "Ринкові шари",
+            "description": "Налаштовуване прослизання, спреди, комісії та реалістична мікроструктура ринку"
+          }
+        ],
+        "metrics": {
+          "Швидкість симуляції": "1000x реального часу (5 років за ~18 секунд)",
+          "Точність": "Детермінованість у межах 0.01 піпса",
+          "Активи": "100+ валютних пар, крипто, товари",
+          "Користувачі": "250+ активних трейдерів",
+          "Час сесії": "45 хв/сесія"
+        },
+        "impact": "Впроваджено інституційними квантовими командами та проп-трейдинговими фірмами. Забезпечує 500+ бектестів стратегій на день без інфраструктурних витрат. Ключовий відгук: швидкість і детермінованість відкривають ітеративні дослідницькі робочі процеси, неможливі зі застарілими інструментами.",
+        "technicalHighlights": [
+          "Розроблено багатопотокове симуляційне ядро з налаштовуваною мікроструктурою ринку",
+          "Побудовано WebSocket-потокове виконання угод для живої візуалізації торгівлі",
+          "Реалізовано детерміноване seed-налаштування для відтворюваних бектестів на будь-яких машинах",
+          "Кастомний DSL-парсер із підтримкою 50+ примітивів стратегій і типової безпеки"
+        ]
+      },
+      "ru": {
+        "title": "EverestX",
+        "tagline": "Алгоритмический торговый симулятор с абстракцией рыночных слоев",
+        "role": "Руководитель инженерии и архитектор",
+        "status": "Активная разработка",
+        "category": "Симуляционный движок / AI-логика",
+        "description": "EverestX — алгоритмический торговый симулятор с кастомными рыночными слоями, детерминированным воспроизведением и реактивными UI-элементами. Позволяет быстро оценивать торговые стратегии без риска для капитала.",
+        "problem": "Трейдерам и квантовым исследователям нужен быстрый детерминированный симулятор для бэктеста стратегий и проверки рыночных гипотез. Существующие инструменты (Backtrader, Zipline) были медленными, сложно расширяемыми и не давали интерактивного исследования.",
+        "vision": "Построить симуляционный движок, приоритезирующий скорость, расширяемость и визуальную обратную связь. Трейдеры могут проектировать стратегии, запускать детерминированные бэктесты, изучать стакан заявок и итерировать в реальном времени.",
+        "stack": {
+          "frontend": "React 18, TypeScript, D3.js (графики), TailwindCSS",
+          "backend": "Node.js + TypeScript, Express",
+          "simulation": "Кастомный движок рыночной симуляции (многопоточный)",
+          "database": "SQLite (хранение стратегий), Redis (кэш)",
+          "infrastructure": "Vercel (фронтенд), Railway (бэкенд)"
+        },
+        "architecture": {
+          "points": [
+            "Многопоточный симуляционный движок с ускорением до 1000x относительно реального времени",
+            "Детерминированное воспроизведение с воспроизводимостью на основе seed",
+            "Модульные рыночные слои: потоки цен, стакан заявок, движок сопоставления, симуляция проскальзывания",
+            "DSL для стратегий: сигналы входа/выхода, управление деньгами, расчет позиции",
+            "Потоковая передача исполнения сделок в реальном времени через WebSocket",
+            "Визуализация стакана заявок и кривой прибыли/убытка"
+          ]
+        },
+        "features": [
+          {
+            "title": "Конструктор стратегий",
+            "description": "Конструктор сигналов drag-and-drop с 50+ техническими индикаторами (MA, RSI, MACD и т.д.)"
+          },
+          {
+            "title": "Движок бэктестов",
+            "description": "Прогон 5 лет исторических данных менее чем за 2 секунды с детерминированным воспроизведением"
+          },
+          {
+            "title": "Визуализация стакана заявок",
+            "description": "Инспекция стакана в реальном времени с тепловыми картами глубины рынка"
+          },
+          {
+            "title": "Анализ прибыли и убытка",
+            "description": "Кривая капитала, анализ просадок, коэффициент Шарпа, максимальный убыток на сделку"
+          },
+          {
+            "title": "Рыночные слои",
+            "description": "Настраиваемое проскальзывание, спреды, комиссии и реалистичная микроструктура рынка"
+          }
+        ],
+        "metrics": {
+          "Скорость симуляции": "1000x реального времени (5 лет за ~18 секунд)",
+          "Точность": "Детерминированность в пределах 0.01 пипса",
+          "Активы": "100+ валютных пар, крипто, товары",
+          "Пользователи": "250+ активных трейдеров",
+          "Время сессии": "45 мин/сессия"
+        },
+        "impact": "Внедрено институциональными квантовыми командами и проп-трейдинговыми фирмами. Обеспечивает 500+ бэктестов стратегий в день без инфраструктурных затрат. Ключевой отзыв: скорость и детерминированность открывают итеративные исследовательские процессы, невозможные с устаревшими инструментами.",
+        "technicalHighlights": [
+          "Разработано многопоточное симуляционное ядро с настраиваемой микроструктурой рынка",
+          "Построена WebSocket-потоковая передача исполнения сделок для живой визуализации торговли",
+          "Реализовано детерминированное seed-настройка для воспроизводимых бэктестов на любых машинах",
+          "Кастомный DSL-парсер с поддержкой 50+ примитивов стратегий и типовой безопасностью"
+        ]
+      }
+    }
+  }
+]

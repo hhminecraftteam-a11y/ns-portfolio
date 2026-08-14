@@ -1,0 +1,334 @@
+{
+  "nav": {
+    "about": "About",
+    "work": "Featured Work",
+    "process": "Process",
+    "pricing": "Services & Pricing",
+    "stack": "Tech Stack"
+  },
+  "header": {
+    "available": "Available for High-Impact Projects",
+    "connect": "Connect Direct",
+    "telegram": "Telegram",
+    "drawer": "Navigation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "brandSubtitle": "AI Product Engineer",
+    "telegramToast": "Opening Telegram conversation with @nazarka_ceo..."
+  },
+  "hero": {
+    "badge": "⚡ Building production-grade AI products and high-performance architectures",
+    "title": "From a Complex Vision to Production-Ready AI — Fast and Reliable.",
+    "subtitle": "I'm Nazar (NS) — AI Product Engineer, Vibe Coder & Full-Stack Founder. I combine product strategy, systems engineering and prompt-first AI workflows to launch resilient web platforms that scale and convert.",
+    "ctaPrimary": "Launch Your Project",
+    "ctaSecondary": "See My Ecosystem",
+    "telegramToast": "Opening Telegram conversation with @nazarka_ceo...",
+    "dualTitle1": "Founder & CEO — Strategic Review",
+    "dualDesc1": "I design and operate a live strategic monitoring network with automated pipelines, regional hubs and real-time alerts for critical decision-makers.",
+    "dualTitle2": "AI Product Engineer & Vibe Coder",
+    "dualDesc2": "I build production-ready MVPs with Claude, Gemini, Google AI Studio and OpenAI — from idea to deployed product 5–10x faster than traditional teams."
+  },
+  "projects": {
+    "eyebrow": "Featured Work",
+    "title": "Production Systems, Engineered End-to-End",
+    "subtitle": "Three real systems spanning the full engineering spectrum: real-time intelligence infrastructure, commercial SaaS conversion, and algorithmic simulation.",
+    "caseStudy": "Case Study",
+    "openPage": "Open page",
+    "viewProject": "View Project",
+    "backHome": "Back home",
+    "notFoundTitle": "Project not found",
+    "notFoundText": "The project you're looking for doesn't exist.",
+    "visit": "Visit project",
+    "statusActive": "Active Production",
+    "statusDev": "Active Development"
+  },
+  "process": {
+    "eyebrow": "How I Work",
+    "title": "Our Process",
+    "subtitle": "From concept to production, I follow a battle-tested methodology that delivers results.",
+    "steps": [
+      {
+        "title": "Discovery & Strategy",
+        "description": "Deep dive into your vision, constraints, and technical requirements. I map the product landscape and identify key opportunities."
+      },
+      {
+        "title": "Architecture & Design",
+        "description": "Blueprint scalable, maintainable systems. Tech stack selection, API design, database architecture, and deployment strategy."
+      },
+      {
+        "title": "Implementation & Iteration",
+        "description": "Rapid development with weekly checkpoints. Code reviews, testing, and continuous optimization for performance and security."
+      },
+      {
+        "title": "Launch & Scale",
+        "description": "Production deployment with monitoring. Post-launch optimization, analytics integration, and ongoing infrastructure support."
+      }
+    ]
+  },
+  "stack": {
+    "eyebrow": "Toolbox",
+    "title": "Tech & AI Stack Matrix",
+    "sections": [
+      { "title": "AI & Vibe Coding", "items": ["Claude Code", "Gemini", "Google AI Studio", "OpenAI Codex", "Prompt Engineering"] },
+      { "title": "Core Web & Engineering", "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "REST APIs"] },
+      { "title": "Infrastructure & Cloud", "items": ["Railway", "Vercel", "GitHub", "Cloudflare"] }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Services & Offerings",
+    "title": "Transparent Engagements, Real Deliverables",
+    "subtitle": "Every engagement is scoped to exact deliverables — no vague timelines, no surprise invoices. You own the code, the architecture and the deployment.",
+    "mostBooked": "Most Booked",
+    "projectPricing": "Project-based pricing",
+    "discuss": "Discuss Project",
+    "discussToast": "Discussing {tier} on Telegram...",
+    "customLine": "Need a custom package? Let's explore your specific requirements on a quick call.",
+    "schedule": "Schedule a consultation",
+    "customPrice": "Custom Quote",
+    "tiers": [
+      {
+        "name": "Fast Launch MVP & Landing",
+        "price": "$300 – $600",
+        "featured": false,
+        "description": "High-converting custom web interface for rapid market validation.",
+        "bullets": [
+          "Custom web interface with Next.js + Tailwind",
+          "Mobile responsive, SEO-optimized build",
+          "Fast deployment — 3–5 days turnaround",
+          "Analytics & performance monitoring setup"
+        ],
+        "cta": "Perfect for validating your idea fast"
+      },
+      {
+        "name": "Full-Stack Web App & AI Integration",
+        "price": "$800 – $1,500",
+        "featured": true,
+        "description": "Complex web application with booking flows, simulators and AI logic.",
+        "bullets": [
+          "Complex web app — booking forms, simulators, dashboards",
+          "Custom REST API / AI tool integration",
+          "Database design & schema optimization",
+          "Deployment on Railway / Vercel",
+          "Structured for scale and maintainability"
+        ],
+        "cta": "Most booked engagement model"
+      },
+      {
+        "name": "Product Engineering & Ecosystem",
+        "price": "Custom Quote",
+        "featured": false,
+        "description": "End-to-end architecture, automation infrastructure and ongoing support.",
+        "bullets": [
+          "End-to-end product architecture & design system",
+          "Telegram bot / channel automation pipelines",
+          "Ongoing infrastructure support & monitoring",
+          "Custom AI workflows & agent orchestration"
+        ],
+        "cta": "For ambitious product ecosystems"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Social Proof",
+    "title": "Trusted by Builders Who Ship",
+    "subtitle": "Real outcomes from the teams behind each production system.",
+    "stars": "5 out of 5 stars",
+    "readCase": "Read the {project} case study",
+    "items": [
+      {
+        "quote": "NS engineered an alerting network that collapsed our decision latency from minutes to under a second. The infrastructure simply runs — no babysitting, no noise.",
+        "author": "Founder",
+        "role": "Strategic Monitoring Network",
+        "project": "Strategic Review",
+        "href": "/projects/strategic-review"
+      },
+      {
+        "quote": "From a brief to a production SaaS on Railway in weeks. Multi-language booking flows, clean SEO architecture — it converts, and visitors notice the polish.",
+        "author": "Operations Lead",
+        "role": "Swedish Service Platform",
+        "project": "Städnu",
+        "href": "/projects/stadnu"
+      },
+      {
+        "quote": "Deterministic backtests at 1000x real-time changed how our team iterates. What used to take a weekend of tuning now takes an afternoon.",
+        "author": "Quant Researcher",
+        "role": "Trading Simulation Engine",
+        "project": "EverestX",
+        "href": "/projects/everestx"
+      }
+    ]
+  },
+  "footer": {
+    "ctaTitle": "Got an ambitious product idea?",
+    "ctaText": "Let's engineer it — from first architecture diagram to production deployment.",
+    "ctaButton": "Start on Telegram",
+    "brandText": "Elite product engineering for ambitious founders. Bespoke web apps, AI integrations & real-time infrastructure.",
+    "colNav": "Navigation",
+    "colProjects": "Projects",
+    "colExplore": "Explore",
+    "links": {
+      "navigation": [
+        { "label": "Home", "href": "/" },
+        { "label": "Featured Work", "href": "#projects" },
+        { "label": "Process", "href": "#process" },
+        { "label": "Services & Pricing", "href": "#pricing" }
+      ],
+      "projects": [
+        { "label": "Tech Stack", "href": "#stack" },
+        { "label": "Strategic Review", "href": "/projects/strategic-review" },
+        { "label": "Städnu", "href": "/projects/stadnu" },
+        { "label": "EverestX", "href": "/projects/everestx" }
+      ],
+      "explore": [
+        { "label": "Case Studies", "href": "/case-studies" },
+        { "label": "Services", "href": "/services" },
+        { "label": "About", "href": "/about" }
+      ]
+    },
+    "copyright": "© 2026 NS — Nazar Semenenko. All rights reserved.",
+    "crafted": "Crafted with Next.js 16, Tailwind CSS & high-level engineering.",
+    "telegramToast": "Opening Telegram conversation with @nazarka_ceo..."
+  },
+  "loading": {
+    "status": "Initializing Product Engineering Environment"
+  },
+  "telegram": {
+    "label": "Start Conversation on Telegram",
+    "consult": "Telegram Consult",
+    "toast": "Opening Telegram conversation with @nazarka_ceo..."
+  },
+  "contact": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "website": "Website",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "sent": "Sent — thank you!",
+    "error": "Something went wrong. Please try again later.",
+    "validation": "Please check the fields and try again.",
+    "tooFast": "You're submitting too quickly — please wait a moment.",
+    "nameRequired": "Name is required.",
+    "nameMin": "Name must be at least 2 characters.",
+    "emailRequired": "Email is required.",
+    "emailInvalid": "Enter a valid email address.",
+    "messageRequired": "Message is required.",
+    "messageMin": "Message should be at least 10 characters.",
+    "messageMax": "Message must be under 5000 characters.",
+    "successName": "Looks good.",
+    "successEmail": "Valid email.",
+    "successMsg": "Great, tell me more."
+  },
+  "consent": {
+    "label": "Cookie consent",
+    "text": "We use anonymous analytics to improve the site. Accept to enable analytics.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "about": {
+    "metaTitle": "About — Nazar Semenenko, AI Product Engineer",
+    "metaDesc": "Nazar Semenenko (NS) — AI Product Engineer, Vibe Coder & Founder. Founder of Strategic Review, builder of Städnu and EverestX. From idea to production-ready AI product.",
+    "ogTitle": "About — Nazar Semenenko, AI Product Engineer",
+    "ogDesc": "AI Product Engineer & Founder building production-grade AI products and high-performance web architectures.",
+    "twitterTitle": "About — Nazar Semenenko",
+    "twitterDesc": "AI Product Engineer & Founder.",
+    "title": "About Me",
+    "storyTitle": "My Story",
+    "story": "I'm Nazar (NS) — AI Product Engineer, Vibe Coder & Full-Stack Founder. I combine product strategy, systems engineering and prompt-first AI workflows to launch resilient web platforms that scale and convert.",
+    "expertiseTitle": "Expertise",
+    "expertise": [
+      "AI Product Development — From concept to production, including prompt engineering, LLM integration, and deployment.",
+      "Next.js & Full-Stack Architectures — Scalable web applications with App Router, Turbopack, and resilient backend integrations.",
+      "Real-Time Infrastructure — Monitoring networks, Telegram automation pipelines, regional hubs with sub-second alert delivery.",
+      "Strategic AI Consulting — AI strategy workshops, product feasibility studies, and roadmap development."
+    ],
+    "experienceTitle": "Experience",
+    "experience": [
+      {
+        "title": "Founder & Lead Engineer — Strategic Review",
+        "desc": "Operates a live strategic monitoring network with automated pipelines, regional hubs and real-time alerts."
+      },
+      {
+        "title": "AI Product Engineer & Vibe Coder",
+        "desc": "Builds production-ready MVPs using Claude, Gemini, Google AI Studio and OpenAI — from idea to deployed product 5–10x faster than traditional teams."
+      },
+      {
+        "title": "Full-Stack Builder — Städnu & EverestX",
+        "desc": "Commercial SaaS for the Swedish market and a crypto simulation engine, both in active production."
+      }
+    ],
+    "ctaTitle": "Let's Build Something Ambitious",
+    "ctaText": "Available for high-impact projects. Let's engineer production-grade AI products together.",
+    "ctaLabel": "Telegram Consult"
+  },
+  "services": {
+    "metaTitle": "Services",
+    "metaDesc": "Service offerings by NS (Nazar Semenenko): AI product development, Next.js architectures, full-stack SaaS builds, strategic consulting and Telegram automation.",
+    "ogTitle": "Services — NS Engineering",
+    "ogDesc": "End-to-end engineering: MVP landing pages, full-stack web apps with AI integration, and product ecosystems.",
+    "eyebrow": "Services",
+    "title": "Service Offerings",
+    "subtitle": "From rapid MVP launchpads to full product ecosystems — each engagement scoped to exact deliverables.",
+    "available": "Available for high-impact projects — remote worldwide.",
+    "ctaLabel": "Discuss Your Project",
+    "items": [
+      {
+        "title": "AI Product Development",
+        "description": "End-to-end AI product development from MVP to production, including prompt engineering, LLM integration, and deployment.",
+        "features": ["Concept validation", "Prompt engineering", "LLM integration", "Deployment"]
+      },
+      {
+        "title": "Next.js & Full-Stack Architectures",
+        "description": "Scalable web applications with Next.js App Router, Turbopack, and resilient backend integrations.",
+        "features": ["Type-safe APIs", "Resilient pipelines", "Turbopack optimization", "Deployment"]
+      },
+      {
+        "title": "Booking & Commerce Systems",
+        "description": "High-converting booking platforms, dynamic scheduling flows, multi-language SEO architecture, hosted on Railway.",
+        "features": ["Booking workflows", "Multi-language SEO", "Payment integration", "Railway hosting"]
+      },
+      {
+        "title": "Telegram Automation Pipelines",
+        "description": "Custom Telegram bot and channel automation for alerts, community ops, and real-time distribution networks.",
+        "features": ["Bot APIs", "Channel automation", "Alert delivery", "Monitoring"]
+      },
+      {
+        "title": "Simulation & Data Engines",
+        "description": "Algorithmic simulators, deterministic replay, market-layer abstraction and reactive data UIs.",
+        "features": ["Simulation engines", "Reactive UIs", "API orchestration", "Analytics"]
+      },
+      {
+        "title": "Strategic AI Consulting",
+        "description": "AI strategy workshops, product feasibility studies, and roadmap development for production-grade AI products.",
+        "features": ["AI readiness assessment", "Roadmap development", "Risk assessment", "Team training"]
+      }
+    ]
+  },
+  "caseStudies": {
+    "metaTitle": "Case Studies",
+    "metaDesc": "Deep-dive case studies of production systems engineered by NS (Nazar Semenenko): Strategic Review, Städnu and EverestX — architecture, stack, metrics and results.",
+    "ogTitle": "Case Studies — NS Engineering",
+    "ogDesc": "Production systems engineered end-to-end: real-time intelligence, commercial SaaS, algorithmic simulation.",
+    "eyebrow": "Case Studies",
+    "title": "Engineering Deep-Dives",
+    "subtitle": "The architecture behind three production systems — the decisions, the stack, and the measurable results that followed."
+  },
+  "cs": {
+    "home": "Home",
+    "projects": "Projects",
+    "role": "Role",
+    "problem": "The Problem",
+    "vision": "The Vision",
+    "architectureTitle": "Architecture & Engineering",
+    "coreArchitecture": "Core Architecture",
+    "keyFeatures": "Key Features & Innovation",
+    "performanceTitle": "Performance Metrics",
+    "impactTitle": "Impact & Results",
+    "techHighlights": "Technical Highlights",
+    "ctaTitle": "Interested in a similar architecture for your product?",
+    "ctaText": "Let's discuss how to engineer a bespoke solution tailored to your exact technical requirements and business goals — same rigor, same standards.",
+    "backProjects": "Back to Projects",
+    "notFound": "Project not found",
+    "similar": "Interested in a similar architecture for your product?"
+  }
+}

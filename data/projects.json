@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "strategic-review",
+    "title": "Strategic Review (Стратегічний Огляд)",
+    "tag": "Platform / Founder Infrastructure",
+    "category": "Founder Platform",
+    "year": "2024–2025",
+    "status": "Active Production",
+    "tech": ["Node.js", "TypeScript", "Telegram API", "PostgreSQL", "Redis", "WebSockets"],
+    "desc": "Independent real-time intelligence & strategic warning network. Custom automation pipelines, regional warning channels (Kyiv, Zhytomyr), real-time alert architecture.",
+    "long": "Strategic Review is a live monitoring platform that aggregates telemetry, runs automated signals and delivers prioritized alerts to stakeholders. Implemented with resilient pipelines, regional hubs, and a rules engine for fast response.",
+    "link": "https://nazarka.dev/projects/strategic-review",
+    "locale": {
+      "ua": {
+        "title": "Strategic Review (Стратегічний Огляд)",
+        "tag": "Платформа засновника / Жива інфраструктура",
+        "desc": "Незалежна мережа розвідки реального часу та стратегічного попередження. Автоматизовані пайплайни, регіональні канали (Київ, Житомир), архітектура миттєвих оповіщень.",
+        "category": "Платформа засновника",
+        "status": "Активний продакшн"
+      },
+      "ru": {
+        "title": "Strategic Review (Стратегический Обзор)",
+        "tag": "Платформа основателя / Живая инфраструктура",
+        "desc": "Независимая сеть разведки реального времени и стратегического предупреждения. Автоматизированные пайплайны, региональные каналы (Киев, Житомир), архитектура мгновенных оповещений.",
+        "category": "Платформа основателя",
+        "status": "Активный продакшн"
+      }
+    }
+  },
+  {
+    "slug": "stadnu",
+    "title": "Städnu",
+    "tag": "Full-Stack / Active Production (2026)",
+    "category": "Full-Stack SaaS",
+    "year": "2024–2026",
+    "status": "Active Production",
+    "tech": ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Railway", "Stripe"],
+    "desc": "High-converting commercial web application for the Swedish market. Multi-language (SE/EN) dynamic booking workflows, SEO architecture, hosted on Railway.",
+    "long": "Städnu is a conversion-optimized booking & service platform focused on seamless localization, resilient hosting on Railway and optimized payment flows.",
+    "link": "https://nazarka.dev/projects/stadnu",
+    "locale": {
+      "ua": {
+        "title": "Städnu",
+        "tag": "Full-Stack / Активна продакшн (2026)",
+        "desc": "Висококонверсійна комерційна веб-платформа для шведського ринку. Мульти-мовні (SE/EN) динамічні бронювання, SEO-архітектура, хостинг на Railway.",
+        "category": "Full-Stack SaaS",
+        "status": "Активний продакшн"
+      },
+      "ru": {
+        "title": "Städnu",
+        "tag": "Full-Stack / Активный продакшн (2026)",
+        "desc": "Высококонверсионная коммерческая веб-платформа для шведского рынка. Мультиязычные (SE/EN) динамические бронирования, SEO-архитектура, хостинг на Railway.",
+        "category": "Full-Stack SaaS",
+        "status": "Активный продакшн"
+      }
+    }
+  },
+  {
+    "slug": "everestx",
+    "title": "EverestX",
+    "tag": "Crypto Simulation Engine / AI Logic",
+    "category": "Simulation Engine",
+    "year": "2023–2025",
+    "status": "Active Development",
+    "tech": ["React", "TypeScript", "D3.js", "Node.js", "Simulation Engine"],
+    "desc": "Algorithmic crypto trading simulator engineered with custom market layers, API logic, and reactive UI elements.",
+    "long": "EverestX provides deterministic simulation, layered agent models and API orchestration for rapid strategy testing and evaluation.",
+    "link": "https://nazarka.dev/projects/everestx",
+    "locale": {
+      "ua": {
+        "title": "EverestX",
+        "tag": "Крипто-симулятор / AI-логіка",
+        "desc": "Алгоритмічний крипто-трейдінг симулятор з кастомними ринковими шарами, API-логікою та реактивними UI-елементами.",
+        "category": "Симуляційний двигун",
+        "status": "Активна розробка"
+      },
+      "ru": {
+        "title": "EverestX",
+        "tag": "Крипто-симулятор / AI-логика",
+        "desc": "Алгоритмический крипто-трейдинг симулятор с кастомными рыночными слоями, API-логикой и реактивными UI-элементами.",
+        "category": "Симуляционный движок",
+        "status": "Активная разработка"
+      }
+    }
+  }
+]
