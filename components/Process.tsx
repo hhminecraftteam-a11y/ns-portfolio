@@ -10,7 +10,7 @@ export default function Process() {
   const steps = t('process.steps') as unknown as { title: string; description: string }[]
 
   return (
-    <section className="py-16 lg:py-24 relative overflow-hidden">
+    <section id="process" aria-labelledby="process-title" className="py-16 lg:py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-cyan-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-1/2 left-0 w-96 h-96 bg-gradient-to-tr from-indigo-500/10 to-transparent rounded-full blur-3xl pointer-events-none" />
@@ -24,6 +24,7 @@ export default function Process() {
             whileInView="visible"
             viewport={{ once: true }}
             className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-4"
+            id="process-title"
           >
             {t('process.title')}
           </motion.h2>

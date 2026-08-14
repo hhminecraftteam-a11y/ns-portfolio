@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+﻿import { test, expect } from '@playwright/test'
 
 const MOBILE = { viewport: { width: 375, height: 812 } }
 const SMALL = { viewport: { width: 320, height: 568 } }
@@ -35,7 +35,23 @@ test('footer contains navigation links', async ({ page }) => {
   expect(linkCount).toBeGreaterThan(0)
 })
 
-for (const device of [MOBILE, SMALL]) {
+  test('process nav link scrolls to the process section', async ({ page }) => {
+    await page.goto('/')
+    await page.waitForLoadState('networkidle')
+
+    // The section must carry the id that the nav links point to
+    const section = page.locator('#process')
+    await expect(section).toHaveCount(1)
+    await expect(section.getByRole('heading', { name: 'process.title' }).or(section.locator('h2'))).toBeVisible()
+
+    // Clicking the nav link jumps to the section
+    await page.locator('a[href="#process"]').first().click()
+    await page.waitForTimeout(500)
+    const pos = await section.evaluate((el) => Math.abs(el.getBoundingClientRect().top))
+    expect(pos).toBeLessThanOrEqual(100)
+  })
+
+  for (const device of [MOBILE, SMALL]) {
   test(`no horizontal overflow on ${device.viewport.width}px viewport`, async ({ browser }) => {
     const context = await browser.newContext({ viewport: device.viewport })
     const page = await context.newPage()
