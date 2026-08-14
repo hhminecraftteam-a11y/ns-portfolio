@@ -141,13 +141,13 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => showToast(t('hero.telegramToast'), 'info')}
-            className="rounded-xl px-7 py-3.5 bg-gradient-to-br from-indigo-600 to-cyan-500 text-black font-semibold shadow-lg shadow-indigo-500/25 transition-all hover:opacity-90 hover:scale-[1.02]"
+            className="rounded-xl px-5 sm:px-7 py-3.5 bg-gradient-to-br from-indigo-600 to-cyan-500 text-black font-semibold shadow-lg shadow-indigo-500/25 transition-all hover:opacity-90 hover:scale-[1.02]"
           >
             {t('hero.ctaPrimary')}
           </a>
           <a
             href="#projects"
-            className="rounded-xl px-7 py-3.5 border border-white/10 hover:border-cyan-500/50 hover:bg-white/5 text-white transition-all"
+            className="rounded-xl px-5 sm:px-7 py-3.5 border border-white/10 hover:border-cyan-500/50 hover:bg-white/5 text-white transition-all"
           >
             {t('hero.ctaSecondary')}
           </a>

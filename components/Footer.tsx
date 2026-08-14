@@ -1,6 +1,6 @@
 "use client"
 import React from 'react'
-import { Mail, Github, Linkedin, Send, ArrowUpRight } from 'lucide-react'
+import { Mail, Github, Send, ArrowUpRight } from 'lucide-react'
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { fadeInUpVariants } from '../utils/animations'
@@ -8,10 +8,9 @@ import { useToast } from './ToastProvider'
 import { useT } from './LocaleProvider'
 
 const socialLinks = [
-  { icon: Github, href: 'https://github.com/nazarka', label: 'GitHub', color: 'hover:text-slate-300' },
-  { icon: Linkedin, href: 'https://www.linkedin.com/in/nazarka', label: 'LinkedIn', color: 'hover:text-blue-400' },
+  { icon: Github, href: 'https://github.com/hhminecraftteam-a11y', label: 'GitHub', color: 'hover:text-slate-300' },
   { icon: Send, href: 'https://t.me/nazarka_ceo', label: 'Telegram', color: 'hover:text-cyan-400' },
-  { icon: Mail, href: 'mailto:hello@nazarka.dev', label: 'Email', color: 'hover:text-indigo-400' },
+  { icon: Mail, href: 'mailto:manageroleksei@gmail.com', label: 'Email', color: 'hover:text-indigo-400' },
 ]
 
 export default function Footer() {
@@ -30,12 +29,12 @@ export default function Footer() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         {/* CTA strip */}
-        <div className="rounded-3xl border border-white/10 bg-gradient-to-r from-indigo-500/10 via-transparent to-cyan-500/10 p-8 md:p-12 mb-16 text-center relative overflow-hidden">
+        <div className="rounded-3xl border border-white/10 bg-gradient-to-r from-indigo-500/10 via-transparent to-cyan-500/10 p-6 sm:p-8 md:p-12 mb-16 text-center relative overflow-hidden">
           <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_30%_20%,rgba(99,102,241,0.15),transparent_50%)]" />
-          <h2 className="text-3xl md:text-4xl font-black text-white mb-4 relative">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-4 relative">
             {t('footer.ctaTitle')}
           </h2>
-          <p className="text-slate-300 mb-8 max-w-xl mx-auto relative">
+          <p className="text-slate-300 text-base sm:text-lg mb-8 max-w-xl mx-auto relative">
             {t('footer.ctaText')}
           </p>
           <a

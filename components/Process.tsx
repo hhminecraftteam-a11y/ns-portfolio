@@ -17,13 +17,13 @@ export default function Process() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 sm:mb-16">
           <motion.h2
             variants={fadeInUpVariants}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-black text-white mb-4"
+            className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-4"
           >
             {t('process.title')}
           </motion.h2>
@@ -33,7 +33,7 @@ export default function Process() {
             whileInView="visible"
             custom={0.1}
             viewport={{ once: true }}
-            className="text-lg text-slate-400 max-w-2xl mx-auto"
+            className="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto"
           >
             {t('process.subtitle')}
           </motion.p>

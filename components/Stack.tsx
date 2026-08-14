@@ -33,7 +33,7 @@ export default function Stack() {
             viewport={{ once: true }}
             custom={0.05}
             id="stack-title"
-            className="text-4xl md:text-5xl font-black text-white mt-4 mb-4"
+            className="text-3xl sm:text-4xl md:text-5xl font-black text-white mt-4 mb-4"
           >
             {t('stack.title')}
           </motion.h2>
